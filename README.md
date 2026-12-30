@@ -2,16 +2,16 @@
 Software Engineering student at Concordia University (Co-op) building machine learning systems end to end: from mining and cleaning the data, to fine-tuning and evaluating models, to serving them reliably. AWS Certified AI Practitioner.<br><br>I've learned that effective AI isn't just about the model. It's about clean data, honest evaluation and the infrastructure that runs it. That's why my projects test every output before trusting it: my code agent only keeps a draft if it passes the project's own tests, and a new model only ships if it beats the ones already in place.<br><br>Most recently, I interned at Deloitte as a Technology Analyst, running data governance for 20K+ enterprise hardware assets and onboarding/offboarding workflows in a 1.8M+ user Microsoft Entra ID directory.<br><br>My Technical Toolkit:<br>Languages: Python, Go, Java, C, JavaScript/TypeScript, SQL, Bash, PowerShell.<br>ML & AI: PyTorch, Hugging Face (Transformers, PEFT), LangGraph, TensorFlow, Scikit-Learn, Pandas, NumPy, LoRA/QLoRA fine-tuning, RAG, Ollama.<br>MLOps & Infrastructure: AWS, Docker, Terraform, MLflow, DVC, GitHub Actions, PostgreSQL, MongoDB, MinIO, FastAPI.
 
 ## 🚀 Featured Projects:
-- **[Rebirth AI](https://github.com/hugobelebinda/rebirth-ai)**: offline open-source agent that modernizes or translates code across 8 languages, testing every draft in a sandbox. Fine-tuned Qwen2.5-Coder models reach ~2.5× the base model's exact matches; 750+ downloads on Hugging Face.
+- **[Rebirth AI](https://github.com/hugobelebinda/rebirth-ai)**: offline open-source agent that modernizes or translates code across 8 languages, testing every draft in a sandbox. Fine-tuned Qwen2.5-Coder models reach ~2.5× the base model's exact matches; 750+ downloads on [Hugging Face](https://huggingface.co/belebindahugo).
 - **[Vramless](https://github.com/momoElbn/vramless)** (first maintainer): open-source Go CLI that runs open coding models on a private, scale-to-zero GPU in your own AWS account. I brought native Linux support and built the model evaluation gate.
-- **GitPulse**: GitHub analytics platform with a Python ETL pipeline and Gradient Boosting forecasts that beat a seasonal baseline by ~5%.
+- **[GitPulse](https://github.com/hugobelebinda/GitPulse)**: GitHub analytics platform with a Python ETL pipeline and Gradient Boosting forecasts that beat a seasonal baseline by ~5%.
 
 ## 🏆 Certifications & Awards:
 - AWS Certified AI Practitioner (AIF-C01)
 - 1st Place, @Hack 2026 Cybersecurity CTF
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hugo-nathan-bele-binda-274bbb349) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hugobelebinda11@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hugo-nathan-bele-binda-274bbb349) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hugobelebinda11@gmail.com) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/belebindahugo)
 
 # 💻 Tech Stack:
 
